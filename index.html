@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The Mind Space — Bhavik's interactive AI/ML engineering portfolio as a navigable 3D world."
+    />
+    <meta name="theme-color" content="#00FFCC" />
+
+    <!-- Social share cards (LinkedIn / X / Slack / iMessage).
+         NOTE: og:image / twitter:image should be an ABSOLUTE URL once deployed —
+         prefix /og.png with the deployed domain (e.g. https://mindspace.dev/og.png).
+         To regenerate og.png: enable preserveDrawingBuffer in ExperienceRoot,
+         fly to a hero vantage, capture the canvas at 1200x630, save to public/og.png. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="The Mind Space — Bhavik" />
+    <meta
+      property="og:description"
+      content="An AI/ML engineering portfolio built as a navigable 3D neural world. Walk the mind."
+    />
+    <meta property="og:image" content="/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Mind Space — Bhavik" />
+    <meta
+      name="twitter:description"
+      content="An AI/ML engineering portfolio built as a navigable 3D neural world. Walk the mind."
+    />
+    <meta name="twitter:image" content="/og.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>The Mind Space — Bhavik</title>
+  </head>
+  <body>
+    <!-- Crawlable / screen-reader summary. The canvas is opaque to machines, so
+         the essentials live here as real HTML: visually hidden, never removed. -->
+    <div
+      id="static-summary"
+      style="
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        clip-path: inset(50%);
+        white-space: nowrap;
+      "
+    >
+      <h1>Bhavik Malik — AI/ML Engineer</h1>
+      <p>
+        An interactive 3D portfolio. Projects: PDF Intelligence Hub (hybrid
+        BM25 + dense retrieval with cross-encoder re-ranking), Online Retail II
+        Customer Intelligence Suite (retention, CLV, segmentation, forecasting,
+        SHAP), Web &amp; App Development (Next.js/FastAPI/Supabase marketplace,
+        Flutter and React client work), plus flagship work in maritime
+        intelligence (NAVIS) and cross-patient EEG seizure generalization (TUSZ).
+      </p>
+      <ul>
+        <li><a href="https://github.com/bhavikk10/pdf_extractor">PDF Intelligence Hub — GitHub</a></li>
+        <li><a href="https://github.com/bhavikk10/online_retail">Online Retail II Suite — GitHub</a></li>
+        <li><a href="https://github.com/bhavikk10">GitHub profile</a></li>
+        <li><a href="https://www.linkedin.com/in/bhavikk-malik-174b64324/">LinkedIn</a></li>
+        <li><a href="mailto:bhavikmalik100706@gmail.com">Email</a></li>
+        <li><a href="/bhavik_resume.pdf">Résumé (PDF)</a></li>
+      </ul>
+    </div>
+    <noscript>
+      <div style="color: #eafbf6; background: #000; font-family: monospace; padding: 24px; line-height: 1.7">
+        <strong>The Mind Space</strong> — Bhavik Malik's AI/ML portfolio is a 3D
+        world and needs JavaScript. The links above (view source) or
+        <a href="/bhavik_resume.pdf" style="color: #00ffcc">the résumé PDF</a>
+        cover everything without it.
+      </div>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
